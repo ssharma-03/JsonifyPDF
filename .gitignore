@@ -1,0 +1,19 @@
+# Virtual environments
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS/editor cruft
+.DS_Store
+.idea/
+.vscode/
+
+# Local outputs
+output.json
+*_assets/
+*.pdf.json
+
